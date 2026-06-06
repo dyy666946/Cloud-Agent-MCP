@@ -1,0 +1,9 @@
+# 忽略 Python 编译缓存
+__pycache__/
+*.pyc
+
+# 忽略本地沙盒工作区（绝对不能把私人数据传上去）
+workspace/
+
+# 忽略系统隐藏文件
+.DS_Store
